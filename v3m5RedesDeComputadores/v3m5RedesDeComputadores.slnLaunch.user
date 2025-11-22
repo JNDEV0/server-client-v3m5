@@ -1,0 +1,17 @@
+```json
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "v3m5RedesDeComputadores.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\v3m5RedesDeComputadoresClient\\v3m5RedesDeComputadoresClient.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
+```

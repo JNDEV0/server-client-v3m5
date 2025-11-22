@@ -1,0 +1,16 @@
+# Server Output
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5006
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /Users/macbook/Desktop/temp/server-client-v3m5/v3m5RedesDeComputadores
+
+# Client Output
+Starting Sensor Monitor Client...
+Thresholds: Temp > 30, Humidity > 80, CO2 > 1000
+[11/22/2025 10:16:48 AM] Temp: 29.76C, Humidity: 45.8%, CO2: 653ppm
+[11/22/2025 10:16:53 AM] Temp: 27.51C, Humidity: 95.35%, CO2: 588ppm
+ALARM: High Humidity detected!
